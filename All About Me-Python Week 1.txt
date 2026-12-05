@@ -1,0 +1,13 @@
+```python
+# My first Python program: introducing myself
+
+name = "Metto Jackson"
+age = 30  # Change this to your actual age
+favourite_language = "Python"
+goal = "To improve my programming skills and become a software developer."
+
+print("Hello! My name is", name)
+print("I am", age, "years old.")
+print("My favourite programming language is", favourite_language)
+print("My goal for this course is", goal)
+```
